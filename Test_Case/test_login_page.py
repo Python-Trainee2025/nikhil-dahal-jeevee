@@ -10,7 +10,8 @@ class Test_login(BaseTest):
 
     def test_login(self):
 
-        url = self.creds["BaseUrl"]
+        url = self.creds["BaseUrl"] #where is this creds coming from?
+
         self.driver.get(url)
         logging.info("Opened Site:")
 

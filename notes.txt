@@ -1,0 +1,7 @@
+add a pytest.ini like the one added here for log config and reports config
+no need for conftest for driver setup if already done in basetest
+right click the env and mark the directory as excluded so that you dont need to push teh entire env everytime
+possible test cases:
+    login->search product->add to cart-> view cart-> update items
+    without login do the same process
+    search results/product page verification
